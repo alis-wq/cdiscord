@@ -1,0 +1,10 @@
+{
+    "id": "cdiscord-velocity",
+    "name": "CDiscord",
+    "version": "1.0",
+    "url": "https://discord.gg/yourserver",
+    "description": "Discord Link System for Velocity",
+    "authors": ["Cesar"],
+    "main": "com.discordlink.velocity.DiscordLinkVelocity",
+    "dependencies": []
+}

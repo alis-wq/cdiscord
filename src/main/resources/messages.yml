@@ -1,0 +1,36 @@
+# Discord Link Plugin Messages
+# You can use Color Codes (&a, &c, etc.)
+
+prefix: "&8[&bDiscordLink&8] &r"
+
+general:
+  no_permission: "&cBunu yapmak için yetkiniz yok!"
+  player_only: "&cBu komutu sadece oyuncular kullanabilir."
+  invalid_usage: "&cKullanım: {usage}"
+  not_configured_admin: "&cPlugin henüz kurulmamış! Lütfen &e/rapor setup &ckomutunu kullanın."
+  not_configured_player: "&cBu sunucuda Discord sistemi henüz aktif edilmemiştir."
+
+link:
+  already_linked: "&cZaten Discord hesabına bağlısınız!"
+  code_generated: "&aBağlantı kodunuz: &e{code} &7(10 dakika geçerli)"
+  code_expired: "&cKodun süresi dolmuş veya geçersiz."
+  success: "&aBaşarıyla bağlandı! Discord: &b{discord}"
+  unlink_success: "&aDiscord bağlantısı kaldırıldı."
+  not_linked: "&cHenüz bir Discord hesabına bağlı değilsiniz."
+  link_required: "&cBu işlem için Discord hesabınızı bağlamalısınız!"
+  link_instruction: "&7Bağlamak için: &e/linkcode <kod>"
+
+report:
+  created: "&bDestek talebi oluşturuldu! Yetkililer en kısa sürede ilgilenecek."
+  message_sent: "&aMesajınız gönderildi!"
+  admin_notification: "&c🆘 YENİ RAPOR &8- &e#{id} &7({player})"
+  closed: "&cDestek talebi kapatıldı."
+  reopened: "&aDestek talebi tekrar açıldı."
+  
+setup:
+  started: "&aWeb kurulum sunucusu başlatıldı!"
+  url: "&eAdres: &f{url}"
+  token: "&eAuth Token: &b{token}"
+  saved: "&aAyarlar kaydedildi! Bot yeniden başlatılıyor..."
+  reload_success: "&aBot başarıyla yeniden bağlandı!"
+  fail: "&cKurulum sunucusu başlatılamadı: {error}"

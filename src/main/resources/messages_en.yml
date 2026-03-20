@@ -1,0 +1,48 @@
+# Discord Link Plugin Messages (English)
+# You can use Color Codes (&a, &c, etc.)
+
+prefix: "&8[&bCDiscord&8] &r"
+
+general:
+  no_permission: "&cYou don't have permission to do this!"
+  player_only: "&cOnly players can use this command."
+  invalid_usage: "&cUsage: {usage}"
+  not_configured_admin: "&cPlugin is not configured yet! Please use &e/rapor setup &ccommand."
+  not_configured_player: "&cDiscord system is not active on this server yet."
+
+link:
+  already_linked: "&cYou are already linked to a Discord account!"
+  code_generated: "&aYour link code: &e{code} &7(Valid for 10 minutes)"
+  code_expired: "&cCode has expired or is invalid."
+  success: "&aSuccessfully linked! Discord: &b{discord}"
+  unlink_success: "&aDiscord link removed."
+  not_linked: "&cYou are not linked to a Discord account yet."
+  link_required: "&cYou must link your Discord account for this action!"
+  link_instruction: "&7To link: &e/linkcode <code>"
+  success_linked: "&aSuccessfully linked! Discord: &b{discord}"
+
+scoreboard:
+  shown: "&aScoreboard is now visible."
+  hidden: "&eScoreboard hidden. It will reappear on new messages."
+
+report:
+  cooldown: "&cYou must wait {time} before creating another report."
+  created: "&bSupport request created! Staff will assist you shortly."
+  message_sent: "&aYour message has been sent!"
+  admin_notification: "&c🆘 NEW REPORT &8- &e#{id} &7({player})"
+  closed: "&cSupport request closed."
+  closed_success: "&a&lSuccess! &aReport #{id} closed. Channel is now hidden from you."
+  reopened: "&aSupport request reopened."
+  already_closed: "&cYou don't have an open report!"
+  no_active: "&cYou don't have an active report."
+  invalid_id: "&cInvalid report ID!"
+  
+setup:
+  started: "&aWeb setup server started!"
+  url: "&eURL: &f{url}"
+  token: "&eAuth Token: &b{token}"
+  saved: "&aSettings saved! Restarting bot..."
+  reload_success: "&aBot successfully reconnected!"
+  fail: "&cCould not start setup server: {error}"
+
+cooldown_wait: "&cYou must wait {time} before creating another report."

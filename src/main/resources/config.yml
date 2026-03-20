@@ -1,0 +1,85 @@
+
+# General Settings
+language: "tr" # "tr" or "en"
+setup_port: 8080
+server_ip: "auto" # "auto" or specific IP like "192.168.1.1"
+
+# Bot Settings
+bot_token: "BOT_TOKEN_HERE"
+guild_id: "GUILD_ID_HERE"
+match_channel_id: "CHANNEL_ID_HERE"
+bot_activity: "Discord Link System"
+link_embed_channels: []  # Channel IDs where !linkembed can be used. Empty = all channels allowed.
+
+# Log System Settings
+logs_enabled: false
+log_channel_id: "CHANNEL_ID_HERE"
+log_events:
+  join: true
+  quit: true
+  death: true
+  kill: true
+
+# Ticket System Settings
+ticket_category_id: "CATEGORY_ID_HERE"
+closed_ticket_category_id: "CATEGORY_ID_HERE"
+archive_category_id: "CATEGORY_ID_HERE"
+support_roles:
+  - "ROLE_ID_1"
+  - "ROLE_ID_2"
+everyone_role_id: "ROLE_ID_HERE"
+admin_discord_id: "USER_ID_HERE"
+report_cooldown: 1800 # Seconds (30 minutes)
+direct_delete_on_close: false # true = skip archive, delete channel immediately | false = archive with Reopen/Delete buttons
+
+# Auto-Thread: Her mesaja otomatik alt başlık (thread) açılacak kanallar
+auto_thread_channels:
+  - "" # Örn: suggestions-tr kanal ID
+  - "" # Örn: suggestions-en kanal ID
+
+# Auto-Reaction: Her mesaja otomatik tepki eklenecek kanallar
+auto_reaction_channels:
+  - "" # Örn: oylama-tr kanal ID
+  - "" # Örn: oylama-en kanal ID
+
+# Auto-Reaction emojileri (sunucu emojisi adı)
+auto_reaction_upvote: "0up"
+auto_reaction_downvote: "0down"
+
+# Embed Settings (Discord Messages)
+embed:
+  color: "#2C8888" # Hex color
+  title: "Ticket System"
+  footer: "Discord Link System"
+  thumbnail: "https://cdn.discordapp.com/attachments/1419374635841228930/1427026055767654571/Moonlit_Medieval_Festivity.jpeg"
+
+# Bot Messages (Legacy - now moves to messages_xx.yml)
+# These are still here for backward compatibility if needed by older code versions
+
+# Setup Notification
+setup_success_message: "✅ **Setup Completed!** The bot has been successfully configured and connected for **{server}**."
+
+# Transcript Settings
+transcript:
+  enabled: true
+  port: 8082
+  base_url: "http://ageofmc.com:8082"
+  token_expiry_hours: 48
+
+# Statistics Settings
+statistics:
+  enabled: true
+
+# Web Link Settings
+link:
+  base_url: "http://ageofmc.com:8080"
+
+# Database Settings (MySQL - for multi-server sync)
+database:
+  enabled: false
+  host: "localhost"
+  port: 3306
+  database: "cdiscord"
+  user: "root"
+  password: "password"
+  table-prefix: "dl_"

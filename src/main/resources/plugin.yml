@@ -1,0 +1,91 @@
+name: CDiscord
+version: 1.0
+main: com.discordlink.core.DiscordLinkPlugin
+api-version: 1.21
+authors: [DiscordPlugin]
+description: Discord Link System
+softdepend: [LuckPerms, PlaceholderAPI]
+
+commands:
+  linkcode:
+    description: Link your Minecraft account to Discord using a code.
+    usage: /linkcode <code>
+  link:
+    description: Link your Minecraft account to Discord
+    usage: /link <code>
+  unlink:
+    description: Unlink your Discord account.
+    usage: /unlink
+  linkstatus:
+    description: Check your link status.
+    usage: /linkstatus
+  unlinkplayer:
+    description: Force unlink a player.
+    permission: discord.admin
+    usage: /unlinkplayer <player>
+  listlinks:
+    description: List all linked accounts.
+    permission: discord.admin
+    usage: /listlinks
+  clearcode:
+    description: Clear active code for a player or Discord ID.
+    permission: discord.admin
+    usage: /clearcode <player|id>
+  activecodes:
+    description: List active codes.
+    permission: discord.admin
+    usage: /activecodes
+  rapor:
+    description: CDiscord Main Command
+    usage: /rapor <subcommand>
+    aliases: [report, ticket]
+  raporkapat:
+    description: Close a report.
+    usage: /raporkapat
+    aliases: [reportclose, ticketclose]
+  raporcheck:
+    description: Check open reports.
+    permission: rapor.admin
+    usage: /raporcheck
+    aliases: [reportcheck, ticketcheck]
+  raporgizle:
+    description: Toggle scoreboard.
+    usage: /raporgizle
+    aliases: [reporttoggle, tickettoggle, reporthide, tickethide]
+  cdiscordreload:
+    description: Reload CDiscord config and restart bot.
+    permission: discord.admin
+    usage: /cdiscordreload
+    aliases: [cdiscordrl, cdrl]
+  discorddm:
+    description: Send a Discord DM to a linked player.
+    permission: discord.admin
+    usage: /discorddm <player> <message>
+    aliases: [ddm]
+  discordmsg:
+    description: Send a message to a Discord channel.
+    permission: discord.admin
+    usage: /discordmsg <channel_id> <message>
+    aliases: [dmsg]
+  raporbildirim:
+    description: Toggle ticket notifications.
+    permission: rapor.admin
+    usage: /raporbildirim
+    aliases: [ticketnotify, reportnotify]
+  autothread:
+    description: Set auto-thread channel.
+    permission: discord.admin
+    usage: /autothread <channel_id|kapat>
+  autoreaction:
+    description: Set auto-reaction channel.
+    permission: discord.admin
+    usage: /autoreaction <channel_id|kapat>
+
+permissions:
+  discord.admin:
+    description: Admin permissions for Discord Link System
+    default: op
+  rapor.admin:
+    description: Admin permissions for Report System
+    default: op
+
